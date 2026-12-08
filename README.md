@@ -35,7 +35,7 @@ A modern, dark-themed Java Swing desktop application built in **Visual Studio Co
    * Install the **Extension Pack for Java** in VS Code.
 2. **Clone & Open:**
    ```bash
-   git clone https://github.com/<your-username>/PopulationApp.git
+   git clone https://github.com/<Malaikadev-pk>/PopulationApp.git
    ```
    Open the `PopulationApp` folder in **VS Code**.
 3. **Run the App:**
