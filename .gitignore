@@ -1,0 +1,13 @@
+# Compiled Java & Maven files
+*.class
+*.jar
+target/
+bin/
+build/
+
+# Exported test images
+population_analysis.png
+
+# OS files
+.DS_Store
+Thumbs.db
