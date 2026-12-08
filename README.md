@@ -16,7 +16,6 @@ A modern, dark-themed Java Swing desktop application built in **Visual Studio Co
 * **IDE:** Visual Studio Code
 
 ## 📸 Screenshots
-## 📸 Screenshots
 
 ### 1. Welcome Screen
 ![Home Screen](screenshots/home_screen.png)
